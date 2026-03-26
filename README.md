@@ -8,7 +8,7 @@ Self-taught front-end developer based in Pretoria, South Africa.
 Focused on building clean, accessible, and performant web interfaces  
 that translate ideas into real user experiences.
 
-[![Portfolio](https://img.shields.io/badge/🚀_Live_Portfolio-6d28d9?style=for-the-badge)](https://your-portfolio-link.com)
+[![Portfolio](https://img.shields.io/badge/🚀_Live_Portfolio-6d28d9?style=for-the-badge)](https://my-portfolio-five-silk-29.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-devmodaka-8b5cf6?style=for-the-badge&logo=github)](https://github.com/devmodaka)
 [![Email](https://img.shields.io/badge/Email-modakamahanyele4@live.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:modakamahanyele4@live.com)
 
@@ -108,16 +108,7 @@ All issued by [freeCodeCamp](https://www.freecodecamp.org) — click to verify:
 | Front End Development Libraries | [Verify ↗](https://www.freecodecamp.org/certification/modaka/front-end-development-libraries) |
 | Data Visualization | [Verify ↗](https://www.freecodecamp.org/certification/modaka/data-visualization) |
 
----
 
-## 📸 Preview
-
-> _Add screenshots of your portfolio here for visual impact._  
-> Tip: drag and drop images directly into the GitHub editor, or use:
-
-```md
-![Portfolio Preview](./screenshots/preview.png)
-```
 
 ---
 
@@ -125,10 +116,10 @@ All issued by [freeCodeCamp](https://www.freecodecamp.org) — click to verify:
 
 ```bash
 # Clone the repository
-git clone https://github.com/devmodaka/your-repo-name.git
+git clone https://github.com/devmodaka/My-Portfolio.git
 
 # Navigate into the project
-cd your-repo-name
+cd My-Portfolio
 
 # Open in browser — no build step needed
 open index.html
